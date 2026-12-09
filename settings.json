@@ -9,7 +9,7 @@
     "ip": "ocean3dsmp.aternos.me",
     "port": 29133,
     "version": "",
-    "try-creative": true
+    "try-creative": false 
   },
   "position": {
     "enabled": true,
